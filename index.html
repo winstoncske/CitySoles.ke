@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CitySoles KE | CSKE Your Perfect Solemate</title>
+
+<style>
+:root{
+  --bg:#0B0D10;
+  --card:#151922;
+  --accent:#00E5FF;
+  --text:#EDEDED;
+  --muted:#9AA4B2;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+
+body{background:var(--bg);color:var(--text);}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  padding:18px 20px;
+  border-bottom:1px solid #222;
+}
+.logo{
+  font-weight:bold;
+  letter-spacing:2px;
+  font-size:20px;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:70px 20px;
+}
+.hero h1{
+  font-size:38px;
+}
+.hero p{
+  color:var(--muted);
+  margin:10px 0 20px;
+}
+
+.btn{
+  display:inline-block;
+  padding:12px 18px;
+  border-radius:30px;
+  margin:5px;
+  text-decoration:none;
+  font-weight:bold;
+}
+.primary{background:var(--accent);color:#000;}
+.outline{border:1px solid var(--accent);color:var(--accent);}
+
+/* SECTIONS */
+section{
+  padding:40px 20px;
+}
+h2{
+  border-left:4px solid var(--accent);
+  padding-left:10px;
+  margin-bottom:20px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+  gap:12px;
+}
+
+.card{
+  background:var(--card);
+  border-radius:14px;
+  padding:12px;
+  transition:0.3s;
+}
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card img{
+  width:100%;
+  border-radius:10px;
+}
+
+.price{
+  color:var(--accent);
+  margin:5px 0;
+}
+
+.whatsapp{
+  display:block;
+  text-align:center;
+  margin-top:10px;
+  padding:8px;
+  background:#25D366;
+  color:#000;
+  border-radius:20px;
+  font-weight:bold;
+  text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:25px;
+  border-top:1px solid #222;
+  color:var(--muted);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CSKE</div>
+  <div>CitySoles KE</div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>CSKE — Your Perfect Solemate</h1>
+  <p>Streetwear × Luxury Footwear Across Kenya</p>
+
+  <a class="btn primary" href="#shop">Shop Now</a>
+  <a class="btn outline" href="https://wa.me/2547XXXXXXXX">WhatsApp</a>
+</div>
+
+<!-- NEW DROPS -->
+<section>
+<h2>🔥 New Drops</h2>
+<div class="grid">
+
+  <div class="card">
+    <img src="https://via.placeholder.com/300">
+    <h3>Jordan 4 Black Cat</h3>
+    <p class="price">KSh 4,500</p>
+    <a class="whatsapp" href="https://wa.me/2547XXXXXXXX?text=I%20want%20Jordan%204%20Black%20Cat%20Size%2042">Order</a>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/300">
+    <h3>Nike Dunk Panda</h3>
+    <p class="price">KSh 3,800</p>
+    <a class="whatsapp" href="#">Order</a>
+  </div>
+
+</div>
+</section>
+
+<!-- BEST SELLERS -->
+<section>
+<h2>⭐ Best Sellers</h2>
+<div class="grid">
+
+  <div class="card">
+    <img src="https://via.placeholder.com/300">
+    <h3>Air Force 1 White</h3>
+    <p class="price">KSh 3,500</p>
+    <a class="whatsapp" href="#">Order</a>
+  </div>
+
+</div>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+<h2>👟 Shop All</h2>
+<div class="grid">
+
+<!-- DUPLICATE THIS FOR 100+ PRODUCTS -->
+<div class="card">
+  <img src="https://via.placeholder.com/300">
+  <h3>Product Name</h3>
+  <p class="price">KSh ---</p>
+  <a class="whatsapp" href="#">Order</a>
+</div>
+
+</div>
+</section>
+
+<footer>
+CSKE — Your Perfect Solemate | CitySoles KE
+</footer>
+
+</body>
+</html>
